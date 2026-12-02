@@ -36,7 +36,7 @@
 window.SKINNY = {
 
   // Datum des letzten Updates (erscheint als "Stand: ...")
-  lastUpdate: "2026-11-26",
+  lastUpdate: "2026-11-30",
 
   // Die Teststrecke. Quelle: SchweizMobil-Track 372593981 ("Skinny-Bitch-Track").
   route: {
@@ -172,7 +172,8 @@ window.SKINNY = {
         { date: "2026-11-16", km: 101.34 },
         { date: "2026-11-19", weightKg: 155.4, km: 101.34 },
         { date: "2026-11-23", km: 105.36 },
-        { date: "2026-11-26", weightKg: 153.5, km: 105.36 }
+        { date: "2026-11-26", weightKg: 153.5, km: 105.36 },
+        { date: "2026-11-30", km: 109.38 }
       ]
     },
     {
@@ -738,6 +739,12 @@ window.SKINNY = {
       typ: "waage",
       title: "Mast-Programm abgebrochen",
       text: "Das vorweihnachtliche Mast-Programm wurde kurzfristig ausgesetzt: El Gordo minus 1,9, neu 153,5. Das ist ein neuer Bestwert um 100 Gramm, mit 11,8 Kilo seit Start ist die Zehn-Kilo-Marke wieder klar zurückerobert. Rocket-Man legt brav nach, minus 0,2 auf 145,7. Coach Lars erbt munter weiter, plus 0,4 auf 82,5. Zwei Wochen Erbfolge am Stück, langsam wird der Coach unheimlich.\n\nAusser Konkurrenz meldet sich El Corto mit 74 Kilo. Die Wertung beginnt allerdings erst bei 80, darunter gilt man hier als Chrüppi und zum Zuschauen verdammt. In Kilo Veritas."
+    },
+    {
+      date: "2026-11-30",
+      typ: "lauf",
+      title: "Polyester gegen Väterchen Frost",
+      text: "El Gordo zog die Lehnwäldli-Runde allein, gemütlich und im Dunkeln. Die Polyester-Trainingshose erwies sich dabei als modisches Statement, nicht als Kälteschutz. Der Frost pfiff ungehindert durch, an Stellen, die hier nicht näher beschrieben werden.\n\nDie Kollegen waren derweil systemrelevant im Einsatz. Rocket-Man produzierte als Beschneiungstechniker Schneeflocken für die Pisten, Coach Lars streute als Wegmeister Salz auf die Strassen, damit sie wieder wegschmelzen. Ein Kreislauf, der sich selbst erhält, ganz ohne Kalorienverbrauch. Die Los Kropfos blieben unauffindbar, vermutlich war es den Semi-Thais schlicht zu kalt."
     }
   ]
 };
