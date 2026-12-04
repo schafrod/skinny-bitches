@@ -36,7 +36,7 @@
 window.SKINNY = {
 
   // Datum des letzten Updates (erscheint als "Stand: ...")
-  lastUpdate: "2026-11-30",
+  lastUpdate: "2026-12-03",
 
   // Die Teststrecke. Quelle: SchweizMobil-Track 372593981 ("Skinny-Bitch-Track").
   route: {
@@ -173,7 +173,8 @@ window.SKINNY = {
         { date: "2026-11-19", weightKg: 155.4, km: 101.34 },
         { date: "2026-11-23", km: 105.36 },
         { date: "2026-11-26", weightKg: 153.5, km: 105.36 },
-        { date: "2026-11-30", km: 109.38 }
+        { date: "2026-11-30", km: 109.38 },
+        { date: "2026-12-03", weightKg: 152.5, km: 109.38 }
       ]
     },
     {
@@ -271,7 +272,8 @@ window.SKINNY = {
         { date: "2026-11-15", km: 69.88 },
         { date: "2026-11-19", weightKg: 145.9, km: 69.88 },
         { date: "2026-11-23", km: 73.90 },
-        { date: "2026-11-26", weightKg: 145.7, km: 73.90 }
+        { date: "2026-11-26", weightKg: 145.7, km: 73.90 },
+        { date: "2026-12-03", weightKg: 146.5, km: 73.90 }
       ]
     },
 
@@ -745,6 +747,12 @@ window.SKINNY = {
       typ: "lauf",
       title: "Polyester gegen Väterchen Frost",
       text: "El Gordo zog die Lehnwäldli-Runde allein, gemütlich und im Dunkeln. Die Polyester-Trainingshose erwies sich dabei als modisches Statement, nicht als Kälteschutz. Der Frost pfiff ungehindert durch, an Stellen, die hier nicht näher beschrieben werden.\n\nDie Kollegen waren derweil systemrelevant im Einsatz. Rocket-Man produzierte als Beschneiungstechniker Schneeflocken für die Pisten, Coach Lars streute als Wegmeister Salz auf die Strassen, damit sie wieder wegschmelzen. Ein Kreislauf, der sich selbst erhält, ganz ohne Kalorienverbrauch. Die Los Kropfos blieben unauffindbar, vermutlich war es den Semi-Thais schlicht zu kalt."
+    },
+    {
+      date: "2026-12-03",
+      typ: "waage",
+      title: "Neuer Tiefpunkt, im besten Sinn",
+      text: "El Gordo meldet sich am Donnerstagmorgen mit 152,5. Minus 1,0, neuer Bestwert, 12,8 Kilo seit Start. Die Frage von El Corto, ob er sich beim Wiegen nicht auf der Keksdose abgestützt habe, wird hiermit amtlich verneint. El Gordo selbst rechnet allerdings vor, das alles diene nur dazu, sich in den nächsten 30 Tagen zurück auf 160 zu katapultieren.\n\nRocket-Man dagegen hat die Beschneiungssaison offenbar mit Fondue-Saison verwechselt: plus 0,8 auf 146,5. Coach Lars schweigt, die Waage vermutlich auch.\n\nAusser Konkurrenz meldet El Corto 75, El Barbudo 136,324 Kilo. Die Schweinefett-Saison habe er unterschätzt, mit drei bis vier Kilo habe er gerechnet. Am Morgen nach dem ersten Advent zeigte die Waage dann aber zäck sieben Kilo mehr. In Kilo Veritas."
     }
   ]
 };
