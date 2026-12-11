@@ -36,7 +36,7 @@
 window.SKINNY = {
 
   // Datum des letzten Updates (erscheint als "Stand: ...")
-  lastUpdate: "2026-12-07",
+  lastUpdate: "2026-12-10",
 
   // Die Teststrecke. Quelle: SchweizMobil-Track 372593981 ("Skinny-Bitch-Track").
   route: {
@@ -175,7 +175,8 @@ window.SKINNY = {
         { date: "2026-11-26", weightKg: 153.5, km: 105.36 },
         { date: "2026-11-30", km: 109.38 },
         { date: "2026-12-03", weightKg: 152.5, km: 109.38 },
-        { date: "2026-12-07", km: 113.40 }
+        { date: "2026-12-07", km: 113.40 },
+        { date: "2026-12-10", weightKg: 153.1, km: 113.40 }
       ]
     },
     {
@@ -274,7 +275,8 @@ window.SKINNY = {
         { date: "2026-11-19", weightKg: 145.9, km: 69.88 },
         { date: "2026-11-23", km: 73.90 },
         { date: "2026-11-26", weightKg: 145.7, km: 73.90 },
-        { date: "2026-12-03", weightKg: 146.5, km: 73.90 }
+        { date: "2026-12-03", weightKg: 146.5, km: 73.90 },
+        { date: "2026-12-10", weightKg: 145.7, km: 73.90 }
       ]
     },
 
@@ -760,6 +762,12 @@ window.SKINNY = {
       typ: "lauf",
       title: "Midlife am Simmeufer",
       text: "El Gordo zog die Lehn-Runde wie (fast) gewohnt allein (Heilanddonner!). Unterwegs lief ihm der Eineiige über den Weg, der ennet der Simme wohnt. Was als kurzer Gruss begann, wurde zur Selbsthilfegruppe auf dem Simme-Damm. Die beiden kamen gemeinsam zum Befund: Midlife-Krise. Die Symptome sind eindeutig, man braucht viel Schlaf, und richtig Spass macht eigentlich nur noch, was irgendwie mit Alkohol zu tun hat.\n\nEin ärztlicher Befund ist nicht überliefert. Immerhin, gelaufen ist er. Plus 4,02 km, total 113,40."
+    },
+    {
+      date: "2026-12-10",
+      typ: "waage",
+      title: "Schweigen ist Gold, Gewicht ist geheim",
+      text: "El Gordo legt 0,6 zu, neu 153,1. Mit 12,2 Kilo seit Start bleibt die Zehner-Marke aber komfortabel im Rückspiegel. Rocket-Man macht den Ausrutscher der Vorwoche wieder wett: minus 0,8, zurück auf 145,7, das sind 3,3 Kilo seit Start.\n\nCoach Lars verweigert die Angabe. Die Redaktion vermutet, dass er unter die 80er-Marke gefallen ist und es ihm schlicht peinlich ist, weniger zu wiegen als ein ausgewachsener Neuntklässler. Ein Coach, der verschwindet statt Kilos zu erben, das gab es in dieser Disziplin noch nie. In Kilo Veritas."
     }
   ]
 };
