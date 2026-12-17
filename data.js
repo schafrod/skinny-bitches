@@ -36,7 +36,7 @@
 window.SKINNY = {
 
   // Datum des letzten Updates (erscheint als "Stand: ...")
-  lastUpdate: "2026-12-10",
+  lastUpdate: "2026-12-17",
 
   // Die Teststrecke. Quelle: SchweizMobil-Track 372593981 ("Skinny-Bitch-Track").
   route: {
@@ -176,7 +176,8 @@ window.SKINNY = {
         { date: "2026-11-30", km: 109.38 },
         { date: "2026-12-03", weightKg: 152.5, km: 109.38 },
         { date: "2026-12-07", km: 113.40 },
-        { date: "2026-12-10", weightKg: 153.1, km: 113.40 }
+        { date: "2026-12-10", weightKg: 153.1, km: 113.40 },
+        { date: "2026-12-17", weightKg: 152.0, km: 113.40 }
       ]
     },
     {
@@ -276,7 +277,8 @@ window.SKINNY = {
         { date: "2026-11-23", km: 73.90 },
         { date: "2026-11-26", weightKg: 145.7, km: 73.90 },
         { date: "2026-12-03", weightKg: 146.5, km: 73.90 },
-        { date: "2026-12-10", weightKg: 145.7, km: 73.90 }
+        { date: "2026-12-10", weightKg: 145.7, km: 73.90 },
+        { date: "2026-12-17", weightKg: 145.8, km: 73.90 }
       ]
     },
 
@@ -768,6 +770,12 @@ window.SKINNY = {
       typ: "waage",
       title: "Schweigen ist Gold, Gewicht ist geheim",
       text: "El Gordo legt 0,6 zu, neu 153,1. Mit 12,2 Kilo seit Start bleibt die Zehner-Marke aber komfortabel im Rückspiegel. Rocket-Man macht den Ausrutscher der Vorwoche wieder wett: minus 0,8, zurück auf 145,7, das sind 3,3 Kilo seit Start.\n\nCoach Lars verweigert die Angabe. Die Redaktion vermutet, dass er unter die 80er-Marke gefallen ist und es ihm schlicht peinlich ist, weniger zu wiegen als ein ausgewachsener Neuntklässler. Ein Coach, der verschwindet statt Kilos zu erben, das gab es in dieser Disziplin noch nie. In Kilo Veritas."
+    },
+    {
+      date: "2026-12-17",
+      typ: "waage",
+      title: "Bestwert ohne Beinarbeit",
+      text: "Am Montag wurde nicht gelaufen. Die meisten hatten gute Gründe, einige sogar glaubwürdige. Die Waage hat es trotzdem gut gemeint: El Gordo minus 1,1, neu 152,0. Das ist ein neuer Bestwert und macht 13,3 Kilo seit Start, mitten in der Rahmsaucen-Hochsaison.\n\nRocket-Man hält die Linie bis aufs Gramm genau, plus 0,1 auf 145,8. Coach Lars schweigt weiter, bei der Redaktion verhärtet sich die Vermutung, dass er erst wieder redet, wenn er über 80 kg ist. In Kilo Veritas."
     }
   ]
 };
